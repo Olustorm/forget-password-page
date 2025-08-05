@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forgot Password</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <a href="#" class="back"> <button class="round-button">&#60;</button> Back</a>
+    <h2>Forgot password</h2>
+    <p>Please enter your email or phone number to reset the password</p>
+
+    <label for="input">Phone number or Email</label>
+    <div class="input-row">
+      <div class="country-dropdown">
+        <select id="country-code">
+           <img src="nigeria flag.png" alt="ng flag">
+          <option value="+234"> <img src="nigeria flag.png" alt="ng flag">Nigeria +234  </option>
+          <option value="+229"><img src="benin flag.png" alt="bn flag"> Benin +229</option>
+          <option value="+237"><img src="cameroon flag.png" alt="cameroon">Cameroon +237</option>
+          <option value="+227"><img src="niger flag.png" alt="niger">Niger +227 </option>
+        </select>
+      </div>
+      <input type="text" id="input" placeholder="08022222222">
+    </div>
+
+    <button class="reset-btn">Reset Password</button>
+  </div>
+</body>
+</html>
